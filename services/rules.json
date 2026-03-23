@@ -1,0 +1,106 @@
+{
+  "sun": {
+    "Aries": "You are bold, energetic, and love taking initiative.",
+    "Taurus": "You are stable, practical, and value comfort and security.",
+    "Gemini": "You are curious, communicative, and adaptable.",
+    "Cancer": "You are emotional, caring, and deeply intuitive.",
+    "Leo": "You are confident, a natural leader, and love attention.",
+    "Virgo": "You are analytical, detail-oriented, and practical.",
+    "Libra": "You value balance, relationships, and harmony.",
+    "Scorpio": "You are intense, passionate, and determined.",
+    "Sagittarius": "You are adventurous, optimistic, and freedom-loving.",
+    "Capricorn": "You are disciplined, ambitious, and hardworking.",
+    "Aquarius": "You are innovative, independent, and forward-thinking.",
+    "Pisces": "You are compassionate, creative, and intuitive."
+  },
+
+  "moon": {
+    "Aries": "You react quickly and express emotions openly.",
+    "Taurus": "You seek emotional stability and comfort.",
+    "Gemini": "You process emotions through communication.",
+    "Cancer": "You are deeply emotional and nurturing.",
+    "Leo": "You crave appreciation and emotional recognition.",
+    "Virgo": "You analyze emotions and seek perfection.",
+    "Libra": "You need emotional balance and harmony.",
+    "Scorpio": "You feel emotions intensely and deeply.",
+    "Sagittarius": "You prefer emotional freedom and optimism.",
+    "Capricorn": "You are emotionally reserved and disciplined.",
+    "Aquarius": "You are emotionally detached but thoughtful.",
+    "Pisces": "You are sensitive, empathetic, and dreamy."
+  },
+
+  "mercury": {
+    "Aries": "You think fast and communicate directly.",
+    "Taurus": "You communicate in a practical and steady way.",
+    "Gemini": "You are highly communicative and quick-thinking.",
+    "Cancer": "You communicate emotionally and intuitively.",
+    "Leo": "You express ideas confidently and creatively.",
+    "Virgo": "You are analytical and detail-focused in communication.",
+    "Libra": "You communicate diplomatically and fairly.",
+    "Scorpio": "You think deeply and communicate intensely.",
+    "Sagittarius": "You speak with enthusiasm and big ideas.",
+    "Capricorn": "You communicate seriously and practically.",
+    "Aquarius": "You think innovatively and unconventionally.",
+    "Pisces": "You think imaginatively and intuitively."
+  },
+
+  "venus": {
+    "Aries": "You love passionately and impulsively.",
+    "Taurus": "You value loyalty and sensual relationships.",
+    "Gemini": "You enjoy playful and intellectual relationships.",
+    "Cancer": "You seek emotional security in love.",
+    "Leo": "You love dramatically and enjoy attention.",
+    "Virgo": "You show love through care and service.",
+    "Libra": "You value harmony and beauty in relationships.",
+    "Scorpio": "You love deeply and intensely.",
+    "Sagittarius": "You seek freedom and adventure in love.",
+    "Capricorn": "You are serious and committed in relationships.",
+    "Aquarius": "You prefer unconventional and independent love.",
+    "Pisces": "You are romantic, dreamy, and compassionate."
+  },
+
+  "mars": {
+    "Aries": "You are energetic, assertive, and action-oriented.",
+    "Taurus": "You act with patience and persistence.",
+    "Gemini": "You are mentally active and quick to act.",
+    "Cancer": "You act based on emotions and protection.",
+    "Leo": "You act with confidence and leadership.",
+    "Virgo": "You act carefully and with precision.",
+    "Libra": "You avoid conflict and seek balance in action.",
+    "Scorpio": "You are intense, determined, and powerful.",
+    "Sagittarius": "You act with enthusiasm and adventure.",
+    "Capricorn": "You are disciplined and goal-driven.",
+    "Aquarius": "You act independently and uniquely.",
+    "Pisces": "You act with compassion and intuition."
+  },
+
+  "jupiter": {
+    "Aries": "You grow through bold actions and leadership.",
+    "Taurus": "You grow through stability and material success.",
+    "Gemini": "You grow through learning and communication.",
+    "Cancer": "You grow through emotional and family connections.",
+    "Leo": "You grow through creativity and self-expression.",
+    "Virgo": "You grow through service and discipline.",
+    "Libra": "You grow through relationships and balance.",
+    "Scorpio": "You grow through transformation and depth.",
+    "Sagittarius": "You grow through exploration and knowledge.",
+    "Capricorn": "You grow through discipline and ambition.",
+    "Aquarius": "You grow through innovation and social impact.",
+    "Pisces": "You grow through spirituality and compassion."
+  },
+
+  "saturn": {
+    "Aries": "You learn discipline in taking initiative.",
+    "Taurus": "You face lessons around stability and attachment.",
+    "Gemini": "You learn structured communication and thinking.",
+    "Cancer": "You face emotional responsibilities and boundaries.",
+    "Leo": "You learn humility in self-expression.",
+    "Virgo": "You face lessons in perfection and service.",
+    "Libra": "You learn responsibility in relationships.",
+    "Scorpio": "You face deep emotional and transformative challenges.",
+    "Sagittarius": "You learn discipline in beliefs and exploration.",
+    "Capricorn": "You are highly disciplined and career-focused.",
+    "Aquarius": "You learn structure in innovation and ideas.",
+    "Pisces": "You face lessons in emotional boundaries and spirituality."
+  }
+}
